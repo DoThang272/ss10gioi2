@@ -1,18 +1,16 @@
 package re.edu.ss10.dto.response;
 
-
 import lombok.*;
 
-@Setter
 @Getter
-@AllArgsConstructor
+@Setter
 @NoArgsConstructor
+@AllArgsConstructor
 @Builder
-public class DoctorDtoResponse {
+public class DoctorResponse {
     private Long id;
-    private String fullName;
+    private String name;
     private String specialization;
-    private int age;
     private String email;
-    private String phoneNumber;
+    private String phone;
 }

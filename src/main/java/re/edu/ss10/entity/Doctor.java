@@ -3,25 +3,26 @@ package re.edu.ss10.entity;
 import jakarta.persistence.*;
 import lombok.*;
 
-@NoArgsConstructor
-@AllArgsConstructor
 @Entity
+@Table(name = "doctors")
 @Getter
 @Setter
+@NoArgsConstructor
+@AllArgsConstructor
 @Builder
-@Table(name = "doctors")
 public class Doctor {
+
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
-    private String fullName;
+    @Column(nullable = false)
+    private String name;
 
     private String specialization;
 
-    private int age;
-
+    @Column(unique = true)
     private String email;
 
-    private String phoneNumber;
+    private String phone;
 }
